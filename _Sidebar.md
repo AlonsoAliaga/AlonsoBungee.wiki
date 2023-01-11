@@ -5,4 +5,4 @@
 ## Features
 + [Features list](https://github.com/AlonsoAliaga/AlonsoBungee/wiki/Features)
 ## Plugin stats
-+ [bStats](https://bstats.org/plugin/bukkit/AlonsoBungee)
++ [bStats](https://bstats.org/plugin/bungeecord/AlonsoBungee)
